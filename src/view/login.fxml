@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.LoginController"
+            prefWidth="800" prefHeight="600">
+    <!-- Pour remplir tout l'écran -->
+    <children>
+        <VBox alignment="CENTER" spacing="20" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+              AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+            <Label text="Connexion" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+            <TextField fx:id="usernameField" promptText="Nom d'utilisateur" prefWidth="300"/>
+            <PasswordField fx:id="passwordField" promptText="Mot de passe" prefWidth="300"/>
+
+            <Button text="Se connecter" onAction="#handleLogin" prefWidth="150"/>
+            <Button text="Créer un compte" onAction="#handleCreateAccount" prefWidth="150"/>
+        </VBox>
+    </children>
+</AnchorPane>

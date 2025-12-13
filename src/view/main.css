@@ -1,0 +1,95 @@
+/* ====== STYLE GLOBAL ====== */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #f5f5f5;
+}
+
+/* ====== TITRES ====== */
+.title-label {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+/* ====== BOUTONS PRINCIPAUX (Dashboard) ====== */
+.dashboard-button {
+    -fx-background-color: linear-gradient(#4CAF50, #3e8e41);
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-padding: 12 30;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.dashboard-button:hover {
+    -fx-background-color: linear-gradient(#45a049, #347c39);
+}
+
+/* Texte d’explication sous les boutons */
+.button-description {
+    -fx-font-size: 13px;
+    -fx-text-fill: #555;
+    -fx-padding: 0 0 15 0;
+    -fx-alignment: CENTER;
+}
+
+/* ====== BOUTON DECONNEXION ====== */
+.logout-button {
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-padding: 10 20;
+    -fx-background-radius: 6;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: #d32f2f;
+}
+
+/* ====== CHAMPS DE TEXTE ====== */
+.text-field, .password-field {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #ccc;
+    -fx-padding: 8;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 2;
+}
+
+/* ====== COMBOBOX ====== */
+.combo-box {
+    -fx-background-radius: 6;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 6;
+}
+
+/* ====== TABLEVIEW (liste des cours) ====== */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 6;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #4CAF50;
+}
+
+.table-view .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-cell-size: 35px;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #e8f5e9;
+}

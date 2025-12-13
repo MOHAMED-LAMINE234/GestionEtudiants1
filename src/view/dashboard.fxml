@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.DashboardController"
+            stylesheets="@../view/main.css">
+
+    <children>
+
+        <VBox spacing="35" alignment="TOP_CENTER"
+              prefWidth="900" prefHeight="700"
+              AnchorPane.topAnchor="20" AnchorPane.bottomAnchor="20"
+              AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20">
+
+            <!-- TITRE -->
+            <Label fx:id="welcomeLabel"
+                   text="Bienvenue sur le tableau de bord !"
+                   styleClass="title-label"/>
+
+            <!-- BOUTON + DESCRIPTION -->
+            <VBox alignment="CENTER">
+                <Button fx:id="handleEtudiantsButton"
+                        text="Gérer les étudiants"
+                        onAction="#handleEtudiants"
+                        styleClass="dashboard-button"/>
+                <Label text="Ajouter, modifier ou supprimer des étudiants."
+                       styleClass="button-description"/>
+            </VBox>
+
+            <VBox alignment="CENTER">
+                <Button fx:id="handleCoursButton"
+                        text="Gérer les cours"
+                        onAction="#handleCours"
+                        styleClass="dashboard-button"/>
+                <Label text="Créer ou éditer les cours disponibles."
+                       styleClass="button-description"/>
+            </VBox>
+
+            <VBox alignment="CENTER">
+                <Button fx:id="handleUsersButton"
+                        text="Gérer les utilisateurs"
+                        onAction="#handleUsers"
+                        styleClass="dashboard-button"/>
+                <Label text="Administrer les comptes des utilisateurs."
+                       styleClass="button-description"/>
+            </VBox>
+
+            <!-- BOUTON DECONNEXION -->
+            <Button text="Se déconnecter"
+                    onAction="#handleLogout"
+                    styleClass="logout-button"/>
+
+        </VBox>
+
+    </children>
+</AnchorPane>

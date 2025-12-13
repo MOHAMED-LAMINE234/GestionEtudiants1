@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/20"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controller.SignupController"
+      alignment="CENTER"
+      spacing="15"
+      style="-fx-background-color: #f0f0f0;"
+      prefWidth="800" prefHeight="600">
+
+    <!-- Champ Nom -->
+    <TextField fx:id="usernameField" promptText="Nom d'utilisateur" maxWidth="300"/>
+
+    <!-- Champ Mot de passe -->
+    <PasswordField fx:id="passwordField" promptText="Mot de passe" maxWidth="300"/>
+
+    <!-- Choix du rôle -->
+    <Label text="Choisir le rôle" style="-fx-font-weight: bold;"/>
+    <ComboBox fx:id="roleComboBox" maxWidth="300"/>
+
+    <!-- Bouton S'inscrire -->
+    <Button text="S'inscrire" onAction="#handleSignup" maxWidth="150"/>
+
+    <!-- Label de statut -->
+    <Label fx:id="statusLabel" style="-fx-text-fill: red;"/>
+
+    <!-- Bouton Retour au Login -->
+    <Button text="Retour au Login" onAction="#handleRetourLogin" maxWidth="150"/>
+
+</VBox>

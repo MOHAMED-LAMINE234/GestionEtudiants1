@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.UserController"
+            stylesheets="@../view/main.css">
+
+    <children>
+
+        <TableView fx:id="tableUsers"
+                   AnchorPane.topAnchor="10"
+                   AnchorPane.leftAnchor="10"
+                   AnchorPane.rightAnchor="10"
+                   AnchorPane.bottomAnchor="200"
+                   onMouseClicked="#selectUser"
+                   styleClass="table-view">
+            <columns>
+                <TableColumn fx:id="colUsername" text="Nom d'utilisateur"/>
+                <TableColumn fx:id="colRole" text="Rôle"/>
+            </columns>
+        </TableView>
+
+        <VBox spacing="10"
+              AnchorPane.leftAnchor="10"
+              AnchorPane.rightAnchor="10"
+              AnchorPane.bottomAnchor="10">
+
+            <TextField fx:id="tfUsername" promptText="Nom d'utilisateur" styleClass="text-field"/>
+            <TextField fx:id="tfPassword" promptText="Mot de passe" styleClass="text-field"/>
+            <ComboBox fx:id="cbRole" promptText="Rôle"/>
+
+            <HBox spacing="10">
+                <Button text="Ajouter" onAction="#addUser" styleClass="dashboard-button"/>
+                <Button text="Modifier" onAction="#updateUser" styleClass="dashboard-button"/>
+                <Button text="Supprimer" onAction="#deleteUser" styleClass="logout-button"/>
+            </HBox>
+
+            <Button text="Retour au Dashboard"
+                    onAction="#handleRetour"
+                    styleClass="logout-button"/>
+        </VBox>
+
+    </children>
+</AnchorPane>
